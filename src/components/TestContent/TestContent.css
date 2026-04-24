@@ -1,0 +1,39 @@
+.test-content {
+    min-height: 120vh;
+    padding: 120px 0;
+}
+
+.test-content h2 {
+    margin-bottom: 32px;
+    font-size: 2.2rem;
+}
+
+.test-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.test-card {
+    min-height: 240px;
+    padding: 28px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.test-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.test-card p {
+    line-height: 1.6;
+    color: #ddd3ee;
+}
+
+@media (max-width: 768px) {
+    .test-grid {
+        grid-template-columns: 1fr;
+    }
+}

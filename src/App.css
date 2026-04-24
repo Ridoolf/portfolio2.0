@@ -1,0 +1,14 @@
+.app {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #05030d 0%, #14051f 45%, #2a0833 100%);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main-content {
+    width: 100%;
+}
