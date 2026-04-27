@@ -29,8 +29,8 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
   transition: all 0.35s ease;
   z-index: -1;
@@ -111,8 +111,8 @@
     border-radius: 22px;
 
     background: rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
 
     box-shadow: 0 14px 35px rgba(0, 0, 0, 0.28);
 
